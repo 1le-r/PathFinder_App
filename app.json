@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "pathfinder",
+    "slug": "pathfinder",
+    "scheme": "pathfinder",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"]
+  }
+}
